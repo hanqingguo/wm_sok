@@ -1,0 +1,14 @@
+# Ignore everything by default
+*
+
+# Allow website files
+!.gitignore
+!index.html
+!README.md
+!assets/
+!assets/paper/
+!assets/paper/*
+!demo_audio_clips/
+!demo_audio_clips/*.mp3
+!demo_audio_clips/manifest.json
+!demo_audio_clips/README.md
